@@ -9,7 +9,9 @@ This is a research WIKI which outlines the goals that Dr. Jesse Golden-Marx, pos
 1. Make sure that I understand Prof. Chris Miller's spectroscopic completeness code
  -- This code is designed to measure the spectroscopic completeness of DESI clusters in terms of targetting redMaPPer BCGs.
 
-  1a. Make sure I can accurately run Chris's code and reproduce his results.  
+ -- Make sure I can accurately run Chris's code and reproduce his results.  
+    
+    -- I need to download the DESI github code repositories and data.  
 
 2. Determine what needs to be updated in Chris's code based on improvements in the DESI pipeline. 
 
